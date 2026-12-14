@@ -1,7 +1,7 @@
 Wild Bash Privacy Policy
 ========================
 
-Last updated: December 13, 2026
+Last updated: December 14, 2026
 
 This Privacy Policy explains what information is processed when you play Wild Bash (the "Game"), the mobile game published on Google Play by AloneWolf ("we", "us", "our"). It also explains how you can control that processing and how to contact us.
 
@@ -11,7 +11,7 @@ Summary
 -------
 
 - No account, no servers of our own. The Game does not ask you to sign up. Your progress, settings and nickname are stored only on your device. We do not receive them.
-- Ads. The Game is free and shows ads through Unity LevelPlay, Unity's ad mediation platform, using the ironSource Ads and Unity Ads networks (all part of Unity Technologies). These partners collect device identifiers, approximate location (derived from your IP address), ad interaction data and diagnostics. You can turn off personalized ads in Settings → Account → Personalized Ads.
+- Ads. The Game is free and shows ads through Unity LevelPlay, Unity's ad mediation platform, using the ironSource Ads and Unity Ads networks (all part of Unity Technologies). These partners collect device identifiers, approximate location (derived from your IP address), ad interaction data and diagnostics. In the EEA, the UK and Switzerland the Game asks for your choice before any ads load. You can change it at any time in Settings → Privacy → Personalized Ads.
 - Purchases. In-app purchases are processed by Google Play. We never see your payment card or bank details.
 - Notifications are scheduled on your device and only if you allow them.
 - Children. The Game is not directed to children under 13.
@@ -110,7 +110,7 @@ The Game does not access your contacts, photos, files, microphone, camera or pre
 
 - Purpose: Showing personalized ads
   Information: As above, used for interest-based advertising
-  Legal basis (EEA, UK, Türkiye): Consent where required. You can turn it off at any time (Section 6).
+  Legal basis (EEA, UK, Türkiye): Consent where required (in the EEA, the UK and Switzerland the Game asks for it before any ads load). You can change your choice at any time (Section 6).
 
 - Purpose: Keeping the Game fair (accurate time, rules for interrupted matches)
   Information: Trusted time, diagnostics log on your device
@@ -144,7 +144,7 @@ California and other U.S. states: under some U.S. state privacy laws, letting ad
 6. Your choices and controls
 ----------------------------
 
-- Personalized ads: Personalized ads are on until you change this. Go to Settings → Account → Personalized Ads and turn the switch off. The Game then asks its ad partners to show only non-personalized (contextual) ads. You may see the same number of ads, but they will not be based on your interests.
+- Personalized ads: If you are in the European Economic Area (EEA), the United Kingdom or Switzerland, the Game asks for your choice (Accept or Decline) before any ads load, and ads stay off until you choose. The Game decides whether to ask from your SIM card or mobile network country or, if neither is available, your device's region and time zone settings. This check happens on your device and does not use location permission. Elsewhere, personalized ads are on until you change this. You can change your choice at any time in Settings → Privacy → Personalized Ads. When the switch is off, the Game asks its ad partners to show only non-personalized (contextual) ads. You may see the same number of ads, but they will not be based on your interests.
 - Advertising ID: on Android 12 and later you can delete your advertising ID in Android Settings → Privacy → Ads (the path can differ by device). On earlier versions you can reset it or opt out of ad personalization there.
 - Unity ads privacy icon: tap the privacy icon in a Unity ad to see or limit the data collected in that ad.
 - No ads between matches: the optional "No Ads" purchase removes interstitial ads. Rewarded ads remain available only when you choose to watch them.
